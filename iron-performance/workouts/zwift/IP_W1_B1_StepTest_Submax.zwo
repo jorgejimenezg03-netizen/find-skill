@@ -1,0 +1,50 @@
+<workout_file>
+    <author>IRON PERFORMANCE</author>
+    <name>IP W1 B1 - Test escalonado submaximo</name>
+    <description>REQUIERE FTP en Zwift = 200 W (anclaje tecnico, no es tu FTP). Escalones de 4 min desde 120 W, +25 W. En el ultimo minuto de cada escalon anota FC, RPE y si puedes hablar en frases. TERMINA el test (sal del workout y pedalea suave 10 min por debajo de 100 W) cuando ocurra lo primero de: RPE 7, ya no puedes hablar en frases, cadencia menor a 80 o dolor de tobillo mayor a 2/10. NO es un test maximo.</description>
+    <sportType>bike</sportType>
+    <tags>
+        <tag name="IRONPERF"/>
+        <tag name="TEST"/>
+    </tags>
+    <workout>
+        <Warmup Duration="600" PowerLow="0.45" PowerHigh="0.60" Cadence="90">
+            <textevent timeoffset="10" message="Calentamiento. ERG activado. Ventilador al maximo."/>
+        </Warmup>
+        <SteadyState Duration="240" Power="0.600" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 1: 120 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="0.725" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 2: 145 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="0.850" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 3: 170 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="0.975" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 4: 195 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla. Si RPE 7: termina"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="1.100" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 5: 220 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla. Si RPE 7: termina"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="1.225" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 6: 245 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla. Si RPE 7: termina"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="1.350" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 7: 270 W"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla. Si RPE 7: termina"/>
+        </SteadyState>
+        <SteadyState Duration="240" Power="1.475" Cadence="90">
+            <textevent timeoffset="5" message="Escalon 8: 295 W (ultimo)"/>
+            <textevent timeoffset="180" message="Anota FC, RPE y prueba de habla"/>
+        </SteadyState>
+        <Cooldown Duration="600" PowerLow="0.55" PowerHigh="0.40" Cadence="85">
+            <textevent timeoffset="10" message="Vuelta a la calma. Registra la FC al minuto 1 y 2."/>
+        </Cooldown>
+    </workout>
+</workout_file>
