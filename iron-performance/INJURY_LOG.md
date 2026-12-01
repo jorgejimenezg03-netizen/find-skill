@@ -6,7 +6,8 @@ _Marco: PAASS (Smith et al., BJSM 2021, consenso internacional sobre el regreso 
 |---|---|---|
 | Oct-2026 | Esguince lateral importante, tobillo derecho. Antecedente de ruptura del LPAA (ligamento peroneoastragalino anterior). Edema óseo en la RM. | Atleta |
 | Dic-2026 | Camina y pedalea sin dolor. | Atleta |
-| **PENDIENTE** | ¿Fisioterapia activa? ¿Alta del traumatólogo? ¿Control del edema óseo por imagen? ¿Restricciones escritas? | Necesario |
+| Dic-2026 | Hace trabajo de fuerza. **En espera de una nueva consulta médica de valoración** (fecha PENDIENTE). Sin alta formal. | Atleta |
+| PENDIENTE | ¿Quién prescribe el trabajo de fuerza actual (fisio o propio)? ¿Control del edema óseo por imagen? ¿Restricciones escritas? | Llevar la tabla PAASS (§3) a la consulta |
 
 ## 2. Monitoreo diario (en el check-in)
 - Dolor 0-10: al despertar · durante la sesión · después · **a las 24 h**.

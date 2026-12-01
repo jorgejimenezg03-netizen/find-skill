@@ -42,7 +42,7 @@ _Última actualización: 2026-12-01 · Fuente: brief inicial del atleta_
 
 ## Compras justificadas (por prioridad)
 1. **Banda pectoral ANT+/BLE** (p. ej. Garmin HRM-Dual o equivalente). **Ahora.** Sin ella, el desacoplamiento cardíaco y las zonas de FC no son fiables. El Fénix 3 HR y Zwift la aceptan.
-2. **Extensiones aerodinámicas + bike fit.** Antes de febrero de 2027 (Fase 3). La posición aero tiene que entrenarse durante meses.
+2. **Extensiones aerodinámicas + bike fit.** **No las tiene (confirmado 2026-12-01).** Compra antes del 15-ene-2027 para que la posición aero entre en la F3. La Venge 2019 suele montar un manubrio integrado: confirma con un distribuidor Specialized qué extensiones (clip-on) son compatibles o si conviene cambiar a un manubrio de abrazadera redonda. Bike fit con las extensiones ya instaladas.
 3. **Potenciómetro para exterior (pedales).** Solo si vas a rodar en exterior a partir de la Fase 5: hace falta para el pacing en carretera y en Cozumel.
 4. Nada más por ahora.
 
