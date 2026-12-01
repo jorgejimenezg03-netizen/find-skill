@@ -5,13 +5,13 @@ _Última actualización: 2026-12-01 · Fuente: brief inicial del atleta_
 | Campo | Valor | Estado |
 |---|---|---|
 | Sexo | Masculino | — |
-| Edad | **PENDIENTE** | Necesaria (FC, recuperación, referencias) |
+| Edad | 22 años | Alta entrenabilidad; FC máx. por test, no por fórmula |
 | Estatura | 180 cm | — |
 | Peso | 86 kg | Reemplazar por promedio 7 días desde 2-dic |
 | Grasa corporal | 26 % (estimada) | Error típico ±3-5 pts según método |
 | Masa libre de grasa (derivada) | ≈ 63.6 kg | Derivada de 86 kg × 0.74; hereda el error |
 | Ingesta | 1,800 kcal (gestionada por nutrióloga) | Dato de contexto, **no** lo modifico |
-| Ciudad / clima de entrenamiento | **PENDIENTE** | Define la estrategia de aclimatación al calor |
+| Ciudad / clima de entrenamiento | Torreón, Coahuila (~1,120 m s. n. m.) | Clima semiárido: calor seco en verano, mañanas frías en dic-ene, humedad baja. Cozumel = nivel del mar + humedad alta |
 
 ## Competencia
 - IRONMAN 70.3 Cozumel — fecha registrada: **domingo 26-sep-2027**.
@@ -22,7 +22,7 @@ _Última actualización: 2026-12-01 · Fuente: brief inicial del atleta_
 | Disciplina | Marca | Ritmo/velocidad |
 |---|---|---|
 | Natación | 1,000 m en 20:00 | 2:00/100 m |
-| Ciclismo | 45 km en 1:10 | 38.6 km/h (¿interior o exterior? ¿con potenciómetro? **PENDIENTE**) |
+| Ciclismo | 45 km en **1:20-1:30** (corregido 2026-12-01) | **30-34 km/h**. Estimación física [H]: ≈160-200 W de media en llano → FTP probable ≈200-250 W (2.3-2.9 W/kg) |
 | Carrera | 10 km en 59:00 | 5:54/km |
 
 ## Disponibilidad

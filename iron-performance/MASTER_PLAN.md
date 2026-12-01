@@ -7,7 +7,7 @@ Clave de evidencia: **[E]** evidencia científica · **[P]** práctica profesion
 ## 1. Auditoría inicial: conclusiones que condicionan todo el plan
 
 1. **La carrera a pie es el factor limitante del 4:30.** Para correr 1:32 en un medio maratón después de 90 km, con calor y humedad, necesitas un medio maratón aislado de ≈1:25-1:28 (≈4:00-4:10/km). Tu referencia es un 10K en 59:00 (5:54/km), y no podrás correr hasta abril, saliendo de una lesión. Ese salto en 6 meses de carrera efectiva no tiene precedente razonable para tu perfil. **[P/H]**
-2. **La bicicleta es tu mayor palanca.** No tiene impacto, puedes entrenarla desde el día 1, tiene 4 meses de ventaja sobre la carrera y la mides con precisión (KICKR). La estrategia invierte ahí. **[P]**
+2. **La bicicleta es tu mayor palanca y también tu segunda brecha.** No tiene impacto, puedes entrenarla desde el día 1, tiene 4 meses de ventaja sobre la carrera y la mides con precisión (KICKR). La estrategia invierte ahí. **[P]** Referencia corregida (2026-12-01): 45 km en 1:20-1:30 (30-34 km/h, en Torreón a ~1,120 m, con aire ≈11 % menos denso que al nivel del mar). FTP probable ≈200-250 W. El escenario A exige ≈300-340 W: **+25-50 % en 9 meses**. A los 22 años y partiendo de una base moderada, hay margen de mejora alto, pero ese rango está en el extremo superior de lo observado. **[H]**
 3. **Natación: Cozumel suele tener corriente a favor** y se reportan tiempos de natación muy rápidos (Slowtwitch, varias ediciones). No dependeremos de ella: el objetivo de natación se planifica para agua quieta. **[P]**
 4. **Riesgo de baja disponibilidad energética (LEA).** Con 1,800 kcal, ≈63.6 kg de masa libre de grasa y el gasto de ejercicio previsto, la disponibilidad energética estimada en la semana 1 queda en ≈19-22 kcal/kg FFM/día. El umbral de riesgo citado con más frecuencia es <30 (en hombres está menos definido). Mis estimaciones tienen error, pero la señal basta para actuar: **el volumen no subirá más allá de la Fase 1 hasta que tu nutrióloga revise el reporte de gasto** (NUTRITION_LIAISON.md). Referencia: IOC Consensus on REDs 2023 (BJSM). **[E]**
 5. **Tobillo:** ruptura del LPAA y edema óseo hace 2 meses. Caminar y pedalear sin dolor es necesario, pero no basta. El regreso se gestiona con criterios PAASS, no por calendario (Smith et al., BJSM 2021). **[E]**
@@ -19,8 +19,8 @@ Clave de evidencia: **[E]** evidencia científica · **[P]** práctica profesion
 | | Natación | T1+T2 | Ciclismo 90 km | Carrera 21.1 km | Total |
 |---|---|---|---|---|---|
 | **A: objetivo** | 0:31 | 0:05 | 2:18 (39.1 km/h) | 1:36 (4:33/km) | **4:30** |
-| **B: realista-ambicioso** | 0:33 | 0:06 | 2:25 (37.2 km/h) | 1:45 (4:59/km) | **4:49** |
-| **C: conservador / tobillo protegido** | 0:35 | 0:07 | 2:35 (34.8 km/h) | 2:00 (5:41/km) | **5:17** |
+| **B: realista-ambicioso** | 0:33 | 0:06 | 2:28 (36.5 km/h, FTP ≈270-290 W) | 1:45 (4:59/km) | **4:52** |
+| **C: conservador / tobillo protegido** | 0:35 | 0:07 | 2:40 (33.8 km/h, FTP ≈235-255 W) | 2:00 (5:41/km) | **5:22** |
 
 **Redistribución frente a tu tabla original:** muevo tiempo del segmento de carrera (1:32 → 1:36) al ciclismo (2:20 → 2:18) y a las transiciones (6 → 5 min). Es la combinación menos dependiente de la variable con más riesgo: el impacto del tobillo.
 
@@ -79,7 +79,9 @@ Taper: reducción del 41-60 % del volumen en ~2 semanas, manteniendo intensidad 
 ### F6 Específica (ago-sep): prioridades
 1. Ritmo de carrera (potencia 70.3 sostenida 2-2.5 h + carrera) · 2. Calor y humedad · 3. Aguas abiertas supervisadas · 4. Nutrición en carrera (plan de tu nutrióloga, ensayo práctico)
 - Simulación principal: 3-4 semanas antes de la carrera (≈80 % de la distancia).
-- Aclimatación al calor: 10-14 días de exposiciones de 60-90 min antes de viajar (Racinais et al., BJSM 2015). **[E]** Protocolo según tu clima local (PENDIENTE).
+- Aclimatación al calor: 10-14 días de exposiciones de 60-90 min antes de viajar (Racinais et al., BJSM 2015). **[E]** Torreón aporta calor **seco** de forma natural en verano (base útil: volumen plasmático, tasa de sudoración). Cozumel es calor **húmedo**, que limita la evaporación del sudor → en ago-sep, sesiones de rodillo en cuarto cerrado, cálido y húmedo, con ventilación reducida, monitoreando FC y RPE. Llegar a Cozumel 4-7 días antes si es posible. **[E/P]**
+- Altitud: Torreón (~1,120 m) no es altitud suficiente para adaptaciones hematológicas (>~2,000 m). La potencia aeróbica al nivel del mar será igual o ligeramente mayor; la **velocidad** con la misma potencia será menor en Cozumel por el aire más denso → el pacing se hace por vatios, nunca por km/h de Torreón. **[E]**
+- Invierno en Torreón: mañanas frías en dic-ene → la bici de calidad, en rodillo.
 - Fuerza: 2×/sem de mantenimiento (pesada, bajo volumen).
 
 ### F7 Taper
