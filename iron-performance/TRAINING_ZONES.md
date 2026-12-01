@@ -44,6 +44,7 @@ _Estado: **PROVISIONAL, solo RPE**. Hasta tener datos de prueba no se usan ritmo
 | — | — | — | — | Pendiente |
 
 ## Frecuencia cardíaca
+- Intervals.icu trae por defecto una FC máx. de 197 y un LTHR de 179: **no están validados; ignora sus zonas de FC**.
 - FC máx.: **desconocida**. No usaré 220 − edad. Se derivará de la FC pico del ramp test (subestimación conocida) y de los umbrales observados.
 - Fénix 3 HR: sin FC en natación; en bici y carrera, la óptica solo sirve para Z1-Z2 constantes. Las zonas de FC se definen **después** de tener la banda pectoral.
 

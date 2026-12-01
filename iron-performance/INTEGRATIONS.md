@@ -7,7 +7,7 @@ _Auditoría: 2026-12-01. Solo hechos verificados. Lo que no pude verificar está
 | RestOrTrain | ❌ | Sin conector instalado. Su sitio está bloqueado por la red de mi entorno; usé solo resultados de búsqueda. |
 | Garmin Connect | ❌ | Sin conector. Garmin no ofrece API personal (solo un programa para empresas). |
 | Zwift | ❌ | Sin API pública para individuos. Las sesiones se entregan por archivo .zwo o por integraciones de partners. |
-| Intervals.icu | ❌ (sin cuenta conocida) | Tiene **API REST abierta** (API key u OAuth) para leer y escribir actividades, wellness y workouts. |
+| Intervals.icu | ✅ desde 2026-12-01 (athlete i825517, lectura y escritura por API) | Tiene **API REST abierta** (API key u OAuth) para leer y escribir actividades, wellness y workouts. |
 | Apple Health | ❌ | Sin conector. |
 | Conectores MCP en tu cuenta de Claude | Ninguno de deporte instalado | En el directorio existen "Strava" (solo lectura) y "athletedata" (Garmin, Apple Health y otros; envía workouts al reloj; proveedor externo). |
 | ironman.com | ❌ | No se puede obtener desde mi entorno → los datos de Cozumel son de fuentes secundarias. |
@@ -32,7 +32,9 @@ Fénix 3 HR ──► Garmin Connect ──► Intervals.icu ◄──► Zwift 
 **RestOrTrain:** se conecta como **consumidor** (Garmin o Intervals.icu como fuente) para su lectura diaria de rest/train. **No vincules su entrega de workouts a Zwift** (evita workouts duplicados) y no aceptes los planes que proponga. Su recomendación diaria entra como **un dato más** de mi semáforo, no como decisión.
 **Límite del Fénix 3 HR:** no proporciona HRV, por lo que la readiness de RestOrTrain se apoyará en FC en reposo, sueño básico y carga. Lo tomo en cuenta al interpretarla.
 
-## 4. Qué necesito que hagas (estrictamente necesario, en este orden)
+## 4. Estado (2026-12-01): cuenta creada, API funcionando, semana 1 en el calendario. **Pendiente: conectar Garmin y Zwift dentro de Intervals.icu (ninguno vinculado todavía; 0 actividades en el historial).**
+
+## 4b. Qué necesito que hagas (estrictamente necesario, en este orden)
 1. **Crear una cuenta en Intervals.icu** → conectar **Garmin Connect** (importa tu historial y las actividades nuevas) y **Zwift** (envío de workouts y retorno de actividades). Para qué: historial, CTL/ATL/TSB y entrega automática de sesiones.
 2. **Generar tu API key** en Intervals.icu (Settings → Developer Settings) y anotar tu **Athlete ID**. **No pegues la key en el chat.** Cuando me digas que la tienes, te muestro un formulario seguro de este entorno para guardarla y te pido permiso para permitir el host `intervals.icu`. Con eso podré: leer actividades y wellness, y escribir las sesiones en tu calendario.
 3. **RestOrTrain:** fuente = Garmin (o Intervals.icu). Comprueba en la app si se puede **desactivar la creación automática de planes** o dejarla solo en modo consulta, y dime qué ves.
