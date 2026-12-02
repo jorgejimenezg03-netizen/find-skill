@@ -32,7 +32,7 @@ Fénix 3 HR ──► Garmin Connect ──► Intervals.icu ◄──► Zwift 
 **RestOrTrain:** se conecta como **consumidor** (Garmin o Intervals.icu como fuente) para su lectura diaria de rest/train. **No vincules su entrega de workouts a Zwift** (evita workouts duplicados) y no aceptes los planes que proponga. Su recomendación diaria entra como **un dato más** de mi semáforo, no como decisión.
 **Límite del Fénix 3 HR:** no proporciona HRV, por lo que la readiness de RestOrTrain se apoyará en FC en reposo, sueño básico y carga. Lo tomo en cuenta al interpretarla.
 
-## 4. Estado (2026-12-01): cuenta creada, API funcionando, semana 1 en el calendario. **Pendiente: conectar Garmin y Zwift dentro de Intervals.icu (ninguno vinculado todavía; 0 actividades en el historial).**
+## 4. Estado (2026-12-01): cuenta creada, API funcionando, semana 1 en el calendario. Garmin (actividades, bienestar, subida de workouts) y Zwift (actividades y workouts) **vinculados el 2026-12-02**. Historial: 0 actividades → falta la importación retroactiva desde Garmin. Bici en interior: grabar solo en Zwift para evitar duplicados.
 
 ## 4b. Qué necesito que hagas (estrictamente necesario, en este orden)
 1. **Crear una cuenta en Intervals.icu** → conectar **Garmin Connect** (importa tu historial y las actividades nuevas) y **Zwift** (envío de workouts y retorno de actividades). Para qué: historial, CTL/ATL/TSB y entrega automática de sesiones.
