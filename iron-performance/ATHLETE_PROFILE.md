@@ -21,9 +21,9 @@ _Última actualización: 2026-12-01 · Fuente: brief inicial del atleta_
 ## Referencias históricas (no representan la condición actual)
 | Disciplina | Marca | Ritmo/velocidad |
 |---|---|---|
-| Natación | 1,000 m en 20:00 | 2:00/100 m |
+| Natación | 1,000 m en 20:00 · **2,000 m a 1:47/100 (ene-2026)** · sep-2026: 2:01-2:06/100 | 2:00/100 m |
 | Ciclismo | 45 km en **1:20-1:30** (corregido 2026-12-01) | **30-34 km/h**. Estimación física [H]: ≈160-200 W de media en llano → FTP probable ≈200-250 W (2.3-2.9 W/kg) |
-| Carrera | 10 km en 59:00 | 5:54/km |
+| Carrera | 10 km en 59:00 · 10 km a 5:58/km (ene-2026) | 5:54/km |
 
 ## Disponibilidad
 - Máx. 4 h/día: 2 h AM + 2 h PM. Es un techo, no una meta.

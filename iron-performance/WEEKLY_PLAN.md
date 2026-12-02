@@ -154,4 +154,4 @@ Ventilador al máximo e hidratación según tu nutrióloga.
 ---
 ## Vista previa de la semana 2 (7-13 dic) · se confirma el domingo con tus datos
 Lun F-C (fuerza C: unilaterales estables + tren superior) · Mar N3 + B3 (Z2 75') · Mié T2 + N4 · Jue B4 (Z2 + 4×5' tempo bajo) + F-A · Vie N5 · Sáb B5 (Z2 90-100') + T3 · Dom descanso.
-Volumen previsto: 7-8 h, sujeto a la revisión de tu nutrióloga (NUTRITION_LIAISON.md).
+Volumen previsto: **6-6.5 h** (D-019: carga crónica ≈0), sujeto a la revisión de tu nutrióloga (NUTRITION_LIAISON.md). B3 de 60-70' y B5 de 80'.
