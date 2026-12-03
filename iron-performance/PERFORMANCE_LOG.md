@@ -22,6 +22,7 @@ _Registro acumulativo. Solo métricas disponibles y fiables. Carga unificada: **
 ## Pruebas y evaluaciones
 | Fecha | Prueba | Resultado | Notas |
 |---|---|---|---|
+| 2026-12-02 | Natación N1 (incompleta) | 3×100 crol a 1:59 | Sesión cortada por confusión con el workout del reloj. RPE y tobillo pendientes |
 | 2026-12-03 | Test escalonado (FC-potencia) | — | |
 | 2026-12-05 | Desacoplamiento Pa:FC, Z2 50' | — | |
 
