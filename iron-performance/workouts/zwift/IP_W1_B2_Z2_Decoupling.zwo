@@ -1,7 +1,7 @@
 <workout_file>
     <author>IRON PERFORMANCE</author>
     <name>IP W1 B2 - Z2 constante + desacoplamiento</name>
-    <description>REQUIERE FTP en Zwift = 200 W (anclaje). Bloque constante por defecto en 144 W. AJUSTA la intensidad del workout para que el bloque de 50 min quede en la potencia del ultimo escalon del jueves con RPE de 3 o menos y habla fluida, menos 5 por ciento. No cambies la potencia ni el ventilador durante los 50 min: se mide la deriva de FC (Pa:FC). Detente si el tobillo pasa de 2/10.</description>
+    <description>REQUIERE FTP en Zwift = 200 W (anclaje). Bloque constante en 140 W (ajustado con el test del 3-dic: VT1 aprox. 145-165 W). No hace falta ajustar la intensidad. No cambies la potencia ni el ventilador durante los 50 min: se mide la deriva de FC (Pa:FC). Detente si el tobillo pasa de 2/10.</description>
     <sportType>bike</sportType>
     <tags>
         <tag name="IRONPERF"/>
@@ -20,7 +20,7 @@
         <SteadyState Duration="60" Power="0.65" Cadence="103">
             <textevent timeoffset="5" message="Cadencia 100-105"/>
         </SteadyState>
-        <SteadyState Duration="3000" Power="0.72" Cadence="90">
+        <SteadyState Duration="3000" Power="0.70" Cadence="90">
             <textevent timeoffset="5" message="Bloque de medicion: 50 min constantes. Misma posicion, sin parar."/>
             <textevent timeoffset="1500" message="Mitad del bloque. Mantener potencia y cadencia."/>
             <textevent timeoffset="2940" message="Ultimo minuto del bloque de medicion"/>

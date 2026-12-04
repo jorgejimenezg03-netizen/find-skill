@@ -1,5 +1,5 @@
 # TRAINING_ZONES
-_Estado: **PROVISIONAL, solo RPE**. Hasta tener datos de prueba no se usan ritmos de competencia ni fórmulas de edad._
+_Estado: **PROVISIONAL**. Bici: FTP estimado por test submáximo (3-dic). Resto: RPE. Hasta tener datos de prueba no se usan ritmos de competencia ni fórmulas de edad._
 
 ## Escala maestra (válida en todas las disciplinas)
 | Zona | RPE (CR-10) | Test del habla | Uso |
@@ -26,7 +26,9 @@ _Estado: **PROVISIONAL, solo RPE**. Hasta tener datos de prueba no se usan ritmo
 
 | Fecha | FTP | Método | W/kg | Z2 | Notas |
 |---|---|---|---|---|---|
-| — | — | — | — | — | Pendiente |
+| 2026-12-03 | **≈200 W (rango 190-215)** | Test escalonado submáximo (4' por escalón; RPE 7 a 225 W, FC 185 de muñeca) | ≈2.35 | 112-150 W (VT1 ≈145-165 W) | Provisional. Se confirma con el ramp test del 23-dic |
+
+**Zonas vigentes (FTP 200 W):** Z1 <110 · Z2 112-150 · Z3 152-180 · Sweet spot 176-188 · Z4 182-210 · Z5 212-240 W.
 
 ## Natación
 - Ritmo provisional para la semana 1: **RPE 4-5 ≈ 2:05-2:20/100 m** (referencia histórica de 2:00/100; sin forzarla).

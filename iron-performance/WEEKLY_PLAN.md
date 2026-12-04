@@ -3,6 +3,7 @@ _Objetivo de la semana: obtener datos de base con seguridad, verificar la tolera
 
 > **Ajuste del 3-dic (sesiones perdidas, sin acumular):** el mié 2 solo se hicieron 3×100 a 1:59 (confusión con el workout del reloj) y no hubo gimnasio.
 > Jue 3: B1 (AM) + **F-A** (PM, con 10' de tobillo en el calentamiento, en lugar de T1) · Vie 4: N2 (AM) + **T1** (PM) · F-B pasa al **lun 7**. El resto no cambia.
+> **Ajuste del 3-dic (2):** B1 hecho por la tarde → F-A pasa al **vie 4 PM**, T1 al **dom 6 (opcional)** y B2 queda fija en **140 W** (ya actualizada en Zwift; no hay que tocar la intensidad).
 > **Natación:** en el reloj, usa el modo simple "Natación en piscina 25 m" y pausa con el botón de vuelta, como acostumbras. No inicies el workout estructurado.
 
 **Volumen total: ≈6 h 05 min** (natación 1:40 · bici 2:05 · fuerza 1:50 · tobillo/movilidad 0:30). Intensidad: ≈95 % en RPE ≤5.

@@ -23,7 +23,7 @@ _Registro acumulativo. Solo métricas disponibles y fiables. Carga unificada: **
 | Fecha | Prueba | Resultado | Notas |
 |---|---|---|---|
 | 2026-12-02 | Natación N1 (incompleta) | 3×100 crol a 1:59 | Sesión cortada por confusión con el workout del reloj. RPE y tobillo pendientes |
-| 2026-12-03 | Test escalonado (FC-potencia) | — | |
+| 2026-12-03 | Test escalonado (FC-potencia) | 101 W / FC 155 / RPE 2 · 120 / 150 / 3 · 144 / 150 / 4 · 165 / 160 / 4 · 185 / 170 / 5 · 207 / 180 / 6 · 225 / 185 / 7 (fin). Calentamiento a FC 135 | FC de muñeca (lecturas iniciales poco fiables). La pendiente de FC sube a partir de 144-165 W → VT1 ≈145-165 W. FTP estimado ≈200 W (190-215). Vatios leídos algo por debajo de los objetivos en los escalones altos |
 | 2026-12-05 | Desacoplamiento Pa:FC, Z2 50' | — | |
 
 ## Fuerza: ejercicios índice (carga × reps @ RIR)
