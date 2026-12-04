@@ -58,4 +58,5 @@ Superficie regular (caminadora o pista), calzado estable, 3 sesiones/semana en d
 ## 6. Bitácora
 | Fecha | Sesión | Dolor (durante / después / 24 h) | Hinchazón | Inestabilidad | Decisión |
 |---|---|---|---|---|---|
+| 2026-12-03 | B1 test escalonado | 1 / 1 ("más fatiga que dolor") / pendiente | No reportada | No | 🟢 Seguir. Factor de riesgo: zapatilla de ciclismo 2 tallas grande (D-024) |
 | | | | | | |
